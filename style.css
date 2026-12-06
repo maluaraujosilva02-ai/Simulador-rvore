@@ -1,0 +1,129 @@
+*{
+    font-family:'Times New Roman', Times, serif;
+    background-color:floralwhite;    
+    text-align:center;
+}
+
+.container h1 {
+    color:darkgreen;
+}
+
+.input-group{
+    width: 100%;
+    margin: 35px 40px 35px 40px;
+    align-items: center;
+    text-align: center;
+   
+}
+
+.input-group button{
+    background-color: darkgreen;
+    border: none;
+    border-radius: 10px;
+    width: 100px;
+    padding: 8px 12px;
+    margin-bottom: 20px;
+    color: white;
+}
+.input-group button:hover{
+    background-color: green;
+    cursor: pointer;
+}
+    
+.player-buttons button{
+    background-color: darkgreen;
+    border: none;
+    border-radius: 10px;
+    width: 100px;
+    padding: 8px 12px;
+    margin-bottom: 20px;
+    color: white;
+}
+
+.player-buttons button:hover{
+    background-color: green;
+    cursor: pointer;
+}
+
+:root{
+    --warning: #ffc107;
+    --danger: #dc3545;
+    --purple: #6f42c1;
+    --success: #28a745;
+    --primary: #007bff;
+}
+
+/*Código reaproveitado*/
+.trees-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.tree-card {
+    border-radius: 12px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    height: 520px;
+        }
+
+        .tree-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 10px;
+            padding-bottom: 10px;
+        }
+input[type="text"] {
+            padding: 4px 20px;
+            border-radius: 8px;
+            font-size: 1rem;
+            width: 70px;
+            outline: none;
+        }
+
+@media (max-width: 900px) {
+            .trees-container {
+                grid-template-columns: 1fr;
+            }
+        }
+
+.diagonistico-box {
+    background-color: #f8f9fa;
+    border: 1px solid #dee2e6;
+    border-radius: 8px;
+    padding: 15px;
+    margin-top: 20px;
+    text-align: left;
+}
+
+.step-counter {
+    font-size: 0.9rem;
+    font-weight: 600;
+        }
+
+.diagnostic-box {
+    padding: 10px 15px;
+    border-radius: 0 8px 8px 0;
+    font-size: 0.9rem;
+    color: black;
+    font-weight: 300;
+}
+
+.history-trail {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    overflow-x: auto;
+    padding-bottom: 5px;
+    margin: auto;
+}
+
+.info-bar{
+    border-radius: 12px;
+    padding: 15px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;    
+}
