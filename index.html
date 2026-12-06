@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simulador de Árvores BST e AVL</title>
+<meta link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+<div class="container">
+    <header>
+        <h1>Simulador de Árvores BST e AVL</h1>
+        <p>Compare o comportamento estrutural entre uma Árvore de Busca Binária comum e uma AVL Auto-Balanceada.</p>
+    </header>
+  
+</div>
+
+    </div>
+    <!-- Trilha de Histórico -->
+    <div class="info-bar">
+        <div class="history-trail" id="historyTrail">
+            <h4>Trilha de Inserções:</h4>
+            <span>(Árvore vazia)</span>
+        </div>
+    </div>
+        </div>
+
+
+    <!-- Visualização Lado a Lado -->
+    <div class="trees-container">
+        <!-- BST -->
+        <div class="tree-card">
+            <div class="tree-header">
+                <h2>BST (Padrão)</h2>
+                <div class="stats">
+                    <span id="statBstNodos">Nós: 0</span>
+                </div>
+            </div>
+            <div class="canvas-wrapper">
+                <svg id="svgBst" viewBox="0 0 500 400"></svg>
+            </div>
+        </div>
+
+        <!-- AVL -->
+        <div class="tree-card">
+            <div class="tree-header">
+                <h2>AVL (Auto-Balanceada)</h2>
+                <div class="stats">
+                    <span>Simples: <strong id="statRotSimples">0</strong></span>
+                    <span>Duplas: <strong id="statRotDuplas">0</strong></span>
+                </div>
+            </div>
+            <div class="canvas-wrapper">
+                <svg id="svgAvl" viewBox="0 0 500 400"></svg>
+            </div>
+        </div>
+    </div>
+
+<!-- Painel de Inserção e Presets -->
+    <div class="control-panel">
+        <div class="input-group">
+            <input type="text" id="inputValor" onkeydown="if(event.key==='Enter') inserirValor()">
+            <button onclick="inserirValor()">Inserir</button>
+            <button class="btn-secondary" onclick="reiniciarTudo()">Reiniciar</button>
+        </div>
+
+   <div class="diagnostic-box" id="diagnosticBox">
+            <strong>Pronto:</strong> Insira um valor numérico acima ou escolha um caso de estudo para iniciar a simulação passo a passo.
+        </div>
+    <!-- Controles de Passo a Passo e Diagnóstico -->
+    <div class="player-panel">
+        <div class="player-controls">
+            <div class="player-buttons">
+                <button class="btn-secondary" onclick="passoAnterior()">Anterior</button>
+                <button class="btn-secondary" onclick="proximoPasso()">Próximo</button>
+                <button class="btn-secondary" id="btnPlay" onclick="togglePlay()">Play Auto</button>
+            </div>
+            <div class="step-counter" id="stepCounter">Passo 0 de 0</div>
+        </div>
+        
+    </div>
+</div>
+<script src="script.js"></script>
+
+</body>
+</html>
